@@ -1,11 +1,37 @@
 <h1 align="center">Hi 👋, I'm Selma Bettaieb</h1>
 <p align="center"><i>Provisioning clusters and questioning my life choices in equal measure.</i></p>
-<h3 align="center">MLOps Engineer. I build AI/ML systems — computer vision, RAG, semantic search — and the infrastructure that runs them in production: Kubernetes, data pipelines, experiment tracking, deployment automation.</h3>
+<h3 align="center">MLOps Engineer.</h3>
 
-- 🔭 **Currently building:** [AI Workbench as a Service](https://github.com/sambett/AI-Workbench-as-a-Service) — Kubernetes platform automating GPU cluster provisioning, JupyterHub notebooks, and Kyverno-enforced access policies via Ansible. Validated on real GPU hardware. [▶ Demo](https://youtu.be/sJ3FgZT5wu0)
-- 📊 **Data infrastructure:** [Spotify Listening Analytics](https://github.com/sambett/spotify) — production-style data lake with Apache Spark, Delta Lake, MinIO, and Trino, queried through Superset
-- ⚙️ **MLOps pipeline:** [Turnover Prediction Pipeline](https://github.com/sambett/MLOPS-burnout) — DVC versioning, MLflow tracking, Deepchecks validation gates, CI/CD
-- 🧠 **Applied AI:** RAG systems, semantic search, and computer vision — see [Medical Literature RAG](https://github.com/sambett/Skin-Cancer-cardio-rag), [Cuisine Semantic Search](https://github.com/sambett/North-Indian-Cuisine-Search-System), and [Helmet Detection (YOLOv8)](https://github.com/sambett/hamlet_detection)
+I build AI/ML systems — computer vision, RAG, semantic search — and the infrastructure that runs them in production: Kubernetes, data pipelines, experiment tracking, deployment automation.
+
+🔭 **Currently building:** [AI Workbench as a Service](https://github.com/sambett/AI-Workbench-as-a-Service) — a Kubernetes platform automating GPU cluster provisioning, JupyterHub notebooks, and Kyverno-enforced access policies via Ansible, validated on real GPU hardware. [▶ Demo](https://youtu.be/sJ3FgZT5wu0)
+
+### Infrastructure & MLOps
+
+| Project | What it does | Stack |
+|---|---|---|
+| [AI Workbench as a Service](https://github.com/sambett/AI-Workbench-as-a-Service) | Self-service Kubernetes platform for GPU research, governed by admission-layer policy | Kubernetes, Ansible, Kyverno, JupyterHub |
+| [Spotify Listening Analytics](https://github.com/sambett/spotify) | Production-style data lake, medallion architecture | Spark, Delta Lake, MinIO, Trino, Superset |
+| [Turnover Prediction Pipeline](https://github.com/sambett/MLOPS-burnout) | End-to-end ML pipeline: versioning, tracking, validation gates, CI/CD | DVC, MLflow, Deepchecks |
+
+### Applied AI
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Medical Literature RAG](https://github.com/sambett/Skin-Cancer-cardio-rag) | Retrieval-augmented search over 4,790 medical abstracts | LangChain, FAISS |
+| [Cuisine Semantic Search](https://github.com/sambett/North-Indian-Cuisine-Search-System) | Vector-embedding recipe search across 3,499+ recipes | ChromaDB, Docker |
+| [Helmet Detection](https://github.com/sambett/hamlet_detection) | Real-time construction-site safety detection | YOLOv8, Streamlit |
+| [Plant Disease Classification](https://github.com/sambett/leaf) | 98% accuracy comparing transfer-learning strategies | VGG16, ResNet50 |
+| [Tunisian License Plate Recognition](https://github.com/sambett/tunisian-license-plate-recognition) | Computer vision pipeline, live public demo | OpenCV, Python |
+| [Female Farmers Health Analysis](https://github.com/sambett/female-farmers-health-analysis) | Random Forest risk prediction + NLP text analysis on occupational health data, 81 farmers × 61 variables | scikit-learn, PCA/MCA, React dashboard |
+
+### Full-Stack / Software Engineering
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Student Housing Management](https://github.com/sambett/student-housing) | Full-stack property management system with advanced search | Java (Jersey), MySQL, React, TypeScript |
+| [DocConnect](https://github.com/sambett/DocConnect-app) | Professor availability tracking system, containerized | Spring Boot, MySQL, Angular, Docker |
+| [TWISE Feedback Platform](https://github.com/sambett/twise-feedback) | Privacy-first, fully local event feedback system with sentiment analysis (hackathon build) | React, DistilBERT |
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
