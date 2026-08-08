@@ -4,7 +4,8 @@
 
 I build AI/ML systems — computer vision, RAG, semantic search — and the infrastructure that runs them in production: Kubernetes, data pipelines, experiment tracking, deployment automation.
 
-📧 **Email:** [sbettaie56@gmail.com](mailto:sbettaie56@gmail.com)
+📧 **Email:** [sbettaie56@gmail.com](mailto:sbettaie56@gmail.com)  or [selmabettaieb9@gmail.com](mailto:selmabettaieb9@gmail.com)
+
 
 🔭 **Currently building:** [AI Workbench as a Service](https://github.com/sambett/AI-Workbench-as-a-Service) — a Kubernetes platform automating GPU cluster provisioning, JupyterHub notebooks, and Kyverno-enforced access policies via Ansible, validated on real GPU hardware. [▶ Demo](https://youtu.be/sJ3FgZT5wu0)
 
